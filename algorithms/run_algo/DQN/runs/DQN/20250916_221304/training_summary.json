@@ -1,0 +1,33 @@
+{
+  "experiment_info": {
+    "algorithm": "MA_DQNAlgorithm",
+    "experiment_name": "DQN-UAV_20250916_221304",
+    "training_time_hours": 1.3747935742139816,
+    "total_episodes": 1000,
+    "total_steps": 480062,
+    "config": {
+      "n_uavs": 4,
+      "n_tasks": 40,
+      "max_episodes": 1000,
+      "state_dim": 239,
+      "action_dim": 42
+    }
+  },
+  "performance_metrics": {
+    "best_efficiency": 174.11026626053217,
+    "best_completion_rate": 1.0,
+    "final_efficiency": 148.05548544216214,
+    "final_completion_rate": 1.0,
+    "average_efficiency": 148.64305243983387,
+    "average_completion_rate": 0.9894,
+    "recent_efficiency": 150.1393781227808,
+    "recent_completion_rate": 0.9927927927927926,
+    "recent_average_reward": 2087.7991944031423
+  },
+  "training_stability": {
+    "efficiency_std": 6.260390541224695,
+    "completion_rate_std": 0.01956118605811008,
+    "efficiency_trend": "improving",
+    "convergence_episode": -1
+  }
+}
